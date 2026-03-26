@@ -3,6 +3,8 @@
 ## 메인
 - [Home](Home)
 
-## 회의 기록
-- [2026-03-26](2026-03-26)
-- [2026-03-27](2026-03-27)
+## 트러블슈팅
+- [TroubleShooting](TroubleShooting)
+
+## 주간 스크럼회의
+- [WeeklyScrum](WeeklyScrum)

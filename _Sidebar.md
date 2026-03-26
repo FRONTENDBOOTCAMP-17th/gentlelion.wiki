@@ -1,6 +1,5 @@
-# 📘 gentlelion Wiki
+# GentleLion
 
-- [🏠 Home](Home)
+[Home](Home)
+---
 
-## 📅 Scrum
-- [스크럼 목록](Scrum)

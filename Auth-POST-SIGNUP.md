@@ -1,7 +1,7 @@
 ## 회원가입
 
 ### PATH
-  `POST : /api/auth/singup`
+  `POST : /api/auth/signup`
 
 ### Request Body
 | Field | Type | Required | Description |

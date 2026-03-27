@@ -1,4 +1,4 @@
-## 회원가입
+## 로그인
 
 ### PATH
   `POST : /api/auth/login`
@@ -22,13 +22,7 @@ Description
     "id": 1,
     "username": "testuser01",
     "nickname": "테스트유저",
-    "createdAt": "2025-01-15T10:30:00",
-    "point": 0
-  }
-  "admin": {
-    "id": 1,
-    "username": "Admin",
-    "nickname": "어드민",
+    "role": "user", // "admin"
     "createdAt": "2025-01-15T10:30:00",
     "point": 0
   }

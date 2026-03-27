@@ -15,7 +15,7 @@
 
 - DELETE
 
-  - 회원탈퇴
+  - [회원탈퇴](Auth-DELETE)
 
 ---
 

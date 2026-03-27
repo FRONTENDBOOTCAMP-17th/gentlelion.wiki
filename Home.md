@@ -84,6 +84,8 @@ feature/이슈번호-product-list
 
 ## API
 
+[API명세서](API명세서)
+
 ### GET /products
 상품 목록 조회
 

@@ -4,24 +4,17 @@
   `POST : /api/auth/singup`
 
 ### Request Body
-```js
-{
-  "id": 1,
-  "username": "testuser01",
-  "nickname": "테스트유저",
-  "createdAt": "2025-01-15T10:30:00"
-}
-```
+| Field | Type | Required | Description |
+|---|---|---|---|
+| username | String | required | 아이디 (4~20자, 영문/숫자) |
+| password | String | required | 비밀번호 (4~20자) |
+| nickname | String | required | 닉네임 (2~20자) |
+
 
 Description
-  - 현재 로그인한 사용자의 정보를 조회합니다.
+  - 회원 정보를 저장합니다.
 
-### Request Header
-| Name | Type | Required | Description |
-|---|---|---|---|
-| Authorization | String | Yes | Bearer access token |
-
-### Response - 200
+### Response - 201
 > 일반유저
 ```json
 {
@@ -47,4 +40,4 @@ Description
 ```
 
 ### Errors
-`401 : 아이디 또는 비밀번호가 올바르지 않습니다.`
+`409 : 이미 사용 중인 아이디입니다.`

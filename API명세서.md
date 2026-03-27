@@ -6,8 +6,8 @@
 
 - POST
 
-  - 회원가입
-  - 로그인
+  - [회원가입](Auth-POST-SIGNUP)
+  - [로그인](Auth-POST-LOGIN)
 
 - PATCH
 

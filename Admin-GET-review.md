@@ -15,7 +15,7 @@ Description
 | Field               | Type          | Description |
 | ------------------- | ------------- | ----------- |
 | content             | Array<Object> | 리뷰 목록       |
-| content[].id        | Number        | 리뷰 ID       |
+| content[].reviewId  | Number        | 리뷰 ID       |
 | content[].productId | Number        | 상품 ID       |
 | content[].userId    | Number        | 작성자 ID      |
 | content[].nickname  | String        | 작성자 닉네임      |
@@ -29,7 +29,7 @@ Description
 {
   "content": [
     {
-      "id": 1,
+      "reviewId": 1,
       "nickname": "홍길동",
       "productId": 10,
       "userId": 3,
@@ -38,8 +38,8 @@ Description
       "createdAt": "2025-01-15T10:30:00"
     },
     {
-      "id": 2,
-      "nickname": "장영",
+      "reviewId": 2,
+      "nickname": "장영실",
       "productId": 12,
       "userId": 5,
       "content": "디자인이 마음에 들어요.",

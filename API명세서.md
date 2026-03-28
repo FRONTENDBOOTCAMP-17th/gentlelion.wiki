@@ -58,9 +58,9 @@
 
   - [리뷰 생성](Review-POST)
 
-- PATCH
+- PUT
 
-  - [리뷰 수정](Review-PATCH)
+  - [리뷰 수정](Review-PUT)
 
 - DELETE
 

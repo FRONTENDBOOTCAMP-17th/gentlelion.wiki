@@ -2,7 +2,7 @@
 
 ### PATH
   `GET : /api/poducts/{productId}/reviews`
-- [상품 API 하위 리소스 형태]()
+- [상품 API 하위 리소스 형태](Products-GET-LIST-id)
 
 
 Description

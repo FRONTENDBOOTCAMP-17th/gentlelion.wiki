@@ -1,7 +1,7 @@
 ## 리뷰 상태 수정
 
 ### PATH
-  `PATCH : /api/admin/reviews/{id}`
+  `PATCH : /api/admin/reviews/{reviewId}`
 
 Description
   - 관리자 권한을 갖는 사용자가 등록된 리뷰의 상태를 수정합니다.

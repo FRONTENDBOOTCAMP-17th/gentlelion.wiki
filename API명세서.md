@@ -56,7 +56,7 @@
 
 - POST
 
-  - 리뷰 생성
+  - [리뷰 생성](Review-POST)
 
 - PATCH
 

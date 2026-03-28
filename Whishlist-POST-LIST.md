@@ -9,7 +9,7 @@ Description
 ### Request Body
 | Field | Type | Required | Description |
 |---|---|---|---|
-| productId | Number | required | 위시리스트에 추가할 [상품 ID]() (상품의 고유 ID를 참조) |
+| productId | Number | required | 위시리스트에 추가할 [상품 ID](Products GET LIST) (상품의 고유 ID를 참조) |
 
 ### Response - 201
 ```json

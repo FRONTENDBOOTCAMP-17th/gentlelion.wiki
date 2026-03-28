@@ -4,8 +4,9 @@
   `POST : /api/products/{productId}/reviews`
 
 Description
-  - 상품 목록에서 후기를 작성합니다.
-  - 해당 상품으 구매한 사용자만 리뷰를 작성할 수 있습니다.
+  - 상품 상세 페이지에서 후기를 작성합니다.
+  - 해당 상품을 구매한 사용자만 리뷰를 작성할 수 있습니다.
+     - [OrderAPI]()에서 `productId` 데이터와 [ReviewAPI]()에서 `productId` 데이터 값이 일치하는지 확인
 
 ### Request Header
 | Name          | Type   | Required | Description         |

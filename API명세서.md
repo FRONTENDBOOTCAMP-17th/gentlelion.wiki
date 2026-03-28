@@ -126,7 +126,7 @@
   - [사용자 상태 수정](Admin-PATCH-users)
   - [상품 정보 수정](Admin-PATCH-products)
   - [리뷰 상태 수정](Admin-PATCH-reviews)
-  - 주문 상태 수정
+  - [주문 상태 수정](Admin-PATCH-orders)
 
 - DELETE
 

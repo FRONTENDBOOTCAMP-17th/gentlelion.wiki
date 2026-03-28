@@ -23,12 +23,8 @@ Description
 | content[].product.category | Number        | 상품 카테고리     |
 | content[].product.color    | String        | 상품 색상 코드    |
 | content[].product.soldOut  | Boolean       | 상품 품절 여부    |
-| content[].orderedAt        | String        | 주문 일시       |
-| content[].address          | String        | 배송지 주소      |
-| content[].firstName        | String        | 주문자 성       |
-| content[].lastName         | String        | 주문자 이름      |
-| content[].phone            | String        | 주문자 연락처     |
-
+| content[].product.orderedAt | String | 주문 일시 |
+| content[].totalPrice  | Number        | 총 주문 금액 |
 
 ### Response - 200
 ```json
@@ -45,10 +41,7 @@ Description
         "soldOut": true,
       },
       "orderedAtt": "2025-01-16T09:00:00",
-      "address" : "서울시 성북구 ...",
-      "firstname" : "홍",
-      "lastname" : "길동",
-      "phone" : "01012341234"
+      "totalPrice": 129000
     }
   ]
 }

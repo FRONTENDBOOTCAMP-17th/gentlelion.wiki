@@ -115,7 +115,7 @@
   - [상품 상세 조회](Admin-GET-product-id)
   - [리뷰 목록 조회](Admin-GET-review)
   - [주문 목록 조회](Admin-GET-order)
-  - 주문 상세 조회
+  - [주문 상세 조회](Admin-GET-order-id)
 
 - POST
 

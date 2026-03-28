@@ -27,7 +27,7 @@
   - [상품 목록 조회](Products-GET-LIST)
   - [상품 상세 조회](Products-GET-LIST-id)
   - [카테고리별 상품 조회](Products-GET-LIST-category)
-  - 검색 결과 조회
+  - [검색 결과 조회](Products-GET-Search)
 
 ---
 

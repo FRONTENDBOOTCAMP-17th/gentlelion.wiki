@@ -1,7 +1,7 @@
 ## 사용자 상세 조회
 
 ### PATH
-  `GET : /api/admin/users/{id}`
+  `GET : /api/admin/users/{userId}`
 
 Description
   - 관리자 권한을 갖는 사용자가 가입된 사용자의 상세정보를 조회합니다.
@@ -12,9 +12,9 @@ Description
 | Authorization | String | required | Bearer access token |
 
 ### Path Parameters
-| Name | Type | Required | Description |
-|---|---|---|---|
-| id| Number | required | 조회할 사용자 ID |
+| Name   | Type   | Required | Description |
+| ------ | ------ | -------- | ----------- |
+| userId | Number | required | 조회할 사용자 ID  |
 
 ### Response Fields
 | Field | Type | Description |
@@ -23,7 +23,7 @@ Description
 | username | String | 사용자 이메일 |
 | nickname | String | 사용자 닉네임 |
 | role | String | 사용자 권한 |
-| point | String | 포인트 |
+| point | Number | 포인트 |
 | createdAt | String | 가입 일시 |
 
 ### Response - 200
@@ -35,7 +35,6 @@ Description
   "role": "USER",
   "createdAt": "2025-01-15T10:30:00",
   "point": 0
-}
 }
 ```
 

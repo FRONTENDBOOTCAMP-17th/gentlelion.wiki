@@ -64,7 +64,7 @@
 
 - DELETE
 
-  - 리뷰 삭제
+  - [리뷰 삭제](Review-DELETE)
 
 ---
 

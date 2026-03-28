@@ -27,7 +27,6 @@ Description
       "color": "#111111",
       "soldOut": false,
       "thumbnailImage": [],
-      "publishedAt": "2025-01-15T10:30:00",
       "createdAt": "2025-01-15T10:00:00"
     }
   ],

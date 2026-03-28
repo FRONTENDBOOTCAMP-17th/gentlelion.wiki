@@ -12,10 +12,12 @@ Description
 |---|---|---|---|
 | id | `Number` | Required | 상품 ID |
 
+
 ### Response Field
 | Field | Type | Description |
 |------|------|-------------|
 | soldOut | Boolean | 상품 품절 여부 (true = 품절, false = 판매중) |
+| color | String | 상품 색상 코드 (예: #111111) |
 
 | dimensions | Object | 상품 치수 정보 |
 |------|------|-------------|

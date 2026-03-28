@@ -25,7 +25,7 @@ Description
 ### Response Fields
 | Field | Type | Description |
 |---|---|---|
-| id | Number | 리뷰 ID |
+| reviewId | Number | 리뷰 ID |
 | productId | Number | 상품 ID |
 | userId | Number | 작성자 ID |
 | nickname | String | 작성자 닉네임 |
@@ -38,7 +38,7 @@ Description
 ### Response - 200
 ```json
 {
-  "id": 1,
+  "reviewId": 1,
   "productId": 10,
   "userId": 3,
   "nickname": "홍길동",

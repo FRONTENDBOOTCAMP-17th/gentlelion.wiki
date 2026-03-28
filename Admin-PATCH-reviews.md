@@ -48,6 +48,7 @@ Description
   "createdAt": "2025-01-15T10:30:00",
   "updatedAt": "2025-01-16T12:00:00"
 }
+```
 
 ### Errors
 

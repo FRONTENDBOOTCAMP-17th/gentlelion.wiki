@@ -9,7 +9,7 @@ Description
 
 ### Query Parameters
 | Name | Type | Reqired | Default | Description |
-|---|---|---|---|
+|---|---|---|---|---|
 | page | `Number` | Required | 0 | 페이지 번호(0부터 시작) |
 | category | `Number` | optional | - | 상품 카테고리(0 = 안경, 1 = 선글라스) |
 | color | `String`| optional | - | 상품 색상 코드 |

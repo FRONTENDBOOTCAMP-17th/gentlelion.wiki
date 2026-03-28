@@ -81,8 +81,8 @@
 
 - DELETE
 
-  - 장바구니 상품 선택 삭제
-  - 장바구니 상품 전체 삭제
+  - [장바구니 상품 선택 삭제](Cart-DELETE-Select)
+  - [장바구니 상품 전체 삭제](Cart-DELETE-All)
 
 ---
 

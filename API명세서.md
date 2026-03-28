@@ -43,7 +43,7 @@
 
 - DELETE
 
-  - 위시리스트 상품 삭제
+  - [위시리스트 상품 삭제](Whishlist-DELETE-List)
 
 ---
 

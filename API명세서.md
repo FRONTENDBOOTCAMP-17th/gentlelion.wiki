@@ -52,7 +52,7 @@
 
 - GET
 
-  - 리뷰 조회
+  - [리뷰 조회](Review-GET)
 
 - POST
 

@@ -36,7 +36,7 @@ Description
   "content": [
     {
       "orderId": 1,
-      "quatity" : 1,
+      "quantity" : 1,
       "product": {
         "id": 1,
         "title": "무스비 02",

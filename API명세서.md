@@ -1,5 +1,5 @@
 # 사용 가이드
- - [API동작흐름도](https://www.figma.com/design/Wl4PONfUzYXLKX80Di2idD/GentleLion?node-id=255-30&t=fuL3SLST6N9ZxutL-1)
+ - [API동작흐름도](API동작흐름도)
  - [데이터 구조](데이터구조)
  - [사용법](사용법)
 ---

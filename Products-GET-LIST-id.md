@@ -17,6 +17,15 @@ Description
 |------|------|-------------|
 | soldOut | Boolean | 상품 품절 여부 (true = 품절, false = 판매중) |
 
+| dimensions | Object | 상품 치수 정보 |
+|------|------|-------------|
+| lensWidth | Number | 렌즈 너비 |
+| bridge | Number | 브릿지 |
+| frameFront | Number | 프레임 프론트 |
+| templeLength | Number | 템플 길이 |
+| lensHeight | Number | 렌즈 높이 |
+| unit | String | 단위 (mm) |
+
 ### Response - 200
 ```json
 {
@@ -25,6 +34,14 @@ Description
   "content": "세부 정보",
   "soldOut": true,
   "images": [],
-  "createdAt": "2025-01-15T10:00:00"
+  "dimensions": {
+    "lensWidth": 152.9,
+    "bridge": 0,
+    "frameFront": 162.9,
+    "templeLength": 109.3,
+    "lensHeight": 44.7,
+    "unit": "mm"
+  },
+  "createdAt": "2025-01-15T10:00:00",
 }
 ```

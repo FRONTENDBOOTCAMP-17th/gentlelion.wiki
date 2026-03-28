@@ -4,7 +4,7 @@
   `DELETE : /api/cart/{cartId}`
 
 Description
-  - 로그인한 사용자의 장바구니 목록에 추가합니다.
+  - 사용자의 장바구니 항목을 선택 삭제합니다.
 
 ### Request Header
 | Name | Type | Required | Description |

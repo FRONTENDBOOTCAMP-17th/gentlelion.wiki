@@ -130,6 +130,6 @@
 
 - DELETE
 
-  - 사용자 삭제
+  - [사용자 삭제](Admin-DELETE-Auth)
   - 상품 삭제
   - 리뷰 삭제

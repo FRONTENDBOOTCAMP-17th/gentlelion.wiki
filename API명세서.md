@@ -39,7 +39,7 @@
 
 - POST
 
-  - 위시리스트 상품 추가
+  - [위시리스트 상품 추가](Whishlist-POST-LIST)
 
 - DELETE
 

@@ -15,7 +15,7 @@ Description
 ### Path Parameters
 | Name | Type | Required | Description |
 |---|---|---|---|
-| id | Number | required | 상태를 수정할 리뷰 ID |
+| reviewId | Number | required | 상태를 수정할 리뷰 ID |
 
 ### Request Body
 | Field | Type | Required | Description |

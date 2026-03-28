@@ -14,7 +14,7 @@ Description
 ### Request Header
 | Name | Type | Required | Description |
 |---|---|---|---|
-| Authorization | String | Yes | Bearer access token |
+| Authorization | String | required | Bearer access token |
 
 ### Response - 200
 > 일반유저

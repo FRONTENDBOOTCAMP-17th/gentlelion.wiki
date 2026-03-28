@@ -16,7 +16,6 @@ Description
 |---|---|---|
 | content | Array<Object> | 장바구니 목록 |
 | content[].cartId | Number | 장바구니 ID |
-| content[].quantity | Number | 장바구니에 담긴 상품 수량 |
 | content[].product | Object | 상품 정보 |
 | content[].product.id | Number | 상품 ID |
 | content[].product.title | String | 상품명 |
@@ -33,7 +32,6 @@ Description
   "content": [
     {
       "cartId": 1,
-      "quantity": 1,
       "product": {
         "id": 1,
         "title": "무스비 02",

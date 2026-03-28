@@ -1,47 +1,54 @@
 ## 리뷰 생성
 
 ### PATH
-  `POST : /api/poducts/{productId}/reviews/{reviewId}`
-- [상품 API 하위 리소스 형태]()
-
+  `POST : /api/products/{productId}/reviews`
 
 Description
-  - 상품 목록에서 후기를 조회합니다.
+  - 상품 목록에서 후기를 작성합니다.
+  - 해당 상품으 구매한 사용자만 리뷰를 작성할 수 있습니다.
+
+### Request Header
+| Name          | Type   | Required | Description         |
+| ------------- | ------ | -------- | ------------------- |
+| Authorization | String | required | Bearer access token |
 
 ### Path Parameters
-| Name | Type | Required | Description |
-|---|---|---|---|
-| productId | Number | required | 리뷰를 조회할 상품 ID |
+| Name      | Type   | Required | Description   |
+| --------- | ------ | -------- | ------------- |
+| productId | Number | required | 리뷰를 작성할 상품 ID |
+
+
+### Request Body
+| Field   | Type   | Required | Description |
+| ------- | ------ | -------- | ----------- |
+| rating  | Number | required | 별점        |
+| content | String | required | 리뷰 내용   |
 
 ### Response Fields
 | Field | Type | Description |
 |---|---|---|
-| content | Array<Obj> | 리뷰 목록 |
-| content[].reviewId | Number | 리뷰 ID |
-| content[].productId | Number | [상품 ID](Products-GET-LIST-id) |
-| content[].nickname | String | [작성자 닉네임](Auth-GET) |
-| content[].rating | Number | 별점 |
-| content[].content | String | 리뷰 내용 |
-| content[].createdAt | String | 리뷰 작성 일시 |
-| page | Number | 현재 페이지 번호 |
-| size | Number | 페이지당 리뷰 수 |
-| hasNext | Boolean | 다음 페이지 존재 여부 |
+| reviewId | Number | 생성된 리뷰 ID |
+| productId | Number | 상품 ID |
+| nickname | String | 작성자 닉네임 |
+| rating | Number | 별점 |
+| content | String | 리뷰 내용 |
+| createdAt | String | 리뷰 작성 일시 |
 
-### Response - 200
+### Response - 201
 ```json
 {
-  "content": [
-    {
-      "reviewId": 1,
-      "productId": 10,
-      "nickname": "테스트유저",
-      "rating": 5,
-      "content": "착용감이 좋고 디자인이 깔끔합니다.",
-      "createdAt": "2025-01-15T10:30:00"
-    }
-  ],
-  "page": 0,
-  "size": 10,
-  "hasNext": true
+   "reviewId": 1,
+   "productId": 10,
+   "nickname": "테스트유저",
+   "rating": 5,
+   "content": "착용감이 좋고 디자인이 깔끔합니다.",
+   "createdAt": "2025-01-15T10:30:00"
 }
 ```
+
+### Errors
+`401 : 인증이 필요합니다.`
+`404 : 상품을 찾을 수 없습니다.`
+`400 : 잘못된 요청입니다.`
+`403 : 구매 이력이 없는 상품입니다.`
+`409 : 이미 리뷰를 작성한 상품입니다.`

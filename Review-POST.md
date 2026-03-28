@@ -6,7 +6,7 @@
 Description
   - 상품 상세 페이지에서 후기를 작성합니다.
   - 해당 상품을 구매한 사용자만 리뷰를 작성할 수 있습니다.
-     - [OrderAPI]()에서 `productId` 데이터와 [ReviewAPI]()에서 `productId` 데이터 값이 일치하는지 확인
+     - [OrderAPI]()에서 `productId` 데이터와 [ReviewAPI](Review-GET)에서 `productId` 데이터 값이 일치하는지 확인
 
 ### Request Header
 | Name          | Type   | Required | Description         |
@@ -48,8 +48,8 @@ Description
 ```
 
 ### Errors
-`401 : 인증이 필요합니다.`
-`404 : 상품을 찾을 수 없습니다.`
 `400 : 잘못된 요청입니다.`
+`401 : 인증이 필요합니다.`
 `403 : 구매 이력이 없는 상품입니다.`
+`404 : 상품을 찾을 수 없습니다.`
 `409 : 이미 리뷰를 작성한 상품입니다.`

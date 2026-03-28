@@ -60,7 +60,7 @@
 
 - PATCH
 
-  - 리뷰 수정
+  - [리뷰 수정](Review-PATCH)
 
 - DELETE
 

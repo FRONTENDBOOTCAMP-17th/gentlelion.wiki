@@ -1,7 +1,7 @@
 ## 상품 등록
 
 ### PATH
-  `GET : /api/admin/products`
+  `POST : /api/admin/products`
 
 Description
   - 관리자 권한을 갖는 사용자가 새로운 상품을 등록합니다.

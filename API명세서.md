@@ -35,7 +35,7 @@
 
 - GET
 
-  - 위시리스트 조회
+  - [위시리스트 조회](Whishlist-GET-LIST)
 
 - POST
 

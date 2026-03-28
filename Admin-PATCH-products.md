@@ -5,7 +5,7 @@
 
 Description
   - 관리자 권한을 갖는 사용자가 특정 상품의 정보를 수정합니다.
-  - 관리자가 상품 정보를 변경하면 [상품조회API](Products-GET-LIST-id) 같은 리소스를 참조합니다.
+  - [상품조회API](Products-GET-LIST-id)와 동일한 상품 데이터를 기반으로 합니다.
 
 ### Request Header
 | Name | Type | Required | Description |

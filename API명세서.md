@@ -131,5 +131,5 @@
 - DELETE
 
   - [사용자 삭제](Admin-DELETE-Auth)
-  - 상품 삭제
+  - [상품 삭제](Admin-DELETE-Products)
   - 리뷰 삭제

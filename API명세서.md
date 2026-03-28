@@ -119,7 +119,7 @@
 
 - POST
 
-  - 상품 등록
+  - [상품 등록](Admin-POST-product)
 
 - PATCH
 

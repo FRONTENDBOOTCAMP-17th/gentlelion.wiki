@@ -18,8 +18,8 @@ Description
 |---|---|---|
 | content | Array<Obj> | 리뷰 목록 |
 | content[].reviewId | Number | 리뷰 ID |
-| content[].productId | Number | [상품 ID](Products GET LIST id) |
-| content[].nickname | String | [작성자 닉네임](Auth GET) |
+| content[].productId | Number | [상품 ID](Products-GET-LIST-id) |
+| content[].nickname | String | [작성자 닉네임](Auth-GET) |
 | content[].rating | Number | 별점 |
 | content[].content | String | 리뷰 내용 |
 | content[].createdAt | String | 리뷰 작성 일시 |

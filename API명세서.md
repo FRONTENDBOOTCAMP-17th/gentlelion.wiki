@@ -91,8 +91,8 @@
 
 - GET
 
-  - 주문 목록 조회
-  - 주문 상세 조회
+  - [주문 목록 조회](Order-GET-List)
+  - [주문 상세 조회](Order-GET-List-id)
 
 - POST
 

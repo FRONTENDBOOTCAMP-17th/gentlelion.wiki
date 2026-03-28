@@ -16,6 +16,15 @@ Description
 |---|---|---|---|
 | id | Number | required | 조회할 상품 ID |
 
+### Response Fields
+| Field | Type | Description |
+|---|---|---|
+| id | Number | 상품 ID |
+| title | String | 상품명 |
+| price | Number | 가격 |
+| stock | Number | 재고 |
+| createdAt | String | 등록 일시 |
+
 ### Response - 200
 ```json
 {

@@ -1,4 +1,4 @@
-## 상품 삭
+## 상품 삭제
 
 ### PATH
   `PATCH : /api/admin/products/{id}`

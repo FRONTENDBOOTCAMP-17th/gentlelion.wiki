@@ -21,6 +21,7 @@ Description
 | content[].nickname  | String        | 작성자 닉네임      |
 | content[].content   | String        | 리뷰 내용       |
 | content[].rating    | Number        | 평점          |
+| content[].status    | String        | 리뷰 상태          |
 | content[].createdAt | String        | 작성 일시       |
 
 
@@ -35,6 +36,7 @@ Description
       "userId": 3,
       "content": "착용감이 좋습니다.",
       "rating": 5,
+      "status": "HIDDEN",
       "createdAt": "2025-01-15T10:30:00"
     },
     {
@@ -44,6 +46,7 @@ Description
       "userId": 5,
       "content": "디자인이 마음에 들어요.",
       "rating": 4,
+      "status": "VISIBLE",
       "createdAt": "2025-01-16T12:00:00"
     }
   ]

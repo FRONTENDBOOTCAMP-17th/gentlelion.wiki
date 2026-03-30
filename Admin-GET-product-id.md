@@ -36,7 +36,7 @@ Description
 {
   "id": 1,
   "title": "무스비 02",
-  "price": 298,000,
+  "price": 298000,
   "content": "세부 정보",
   "color": "#111111",
   "soldOut": true,

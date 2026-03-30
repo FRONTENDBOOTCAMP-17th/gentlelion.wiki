@@ -1,4 +1,4 @@
-## 리뷰 삭
+## 리뷰 삭제
 
 ### PATH
   `PATCH : /api/admin/reviews/{reviewId}`

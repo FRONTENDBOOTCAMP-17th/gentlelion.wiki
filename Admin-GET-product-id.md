@@ -24,15 +24,32 @@ Description
 | price | Number | 가격 |
 | stock | Number | 재고 |
 | createdAt | String | 등록 일시 |
+| lensWidth | Number | 렌즈 너비 |
+| bridge | Number | 브릿지 |
+| frameFront | Number | 프레임 프론트 |
+| templeLength | Number | 템플 길이 |
+| lensHeight | Number | 렌즈 높이 |
+| unit | String | 단위 (mm) |
 
 ### Response - 200
 ```json
 {
   "id": 1,
-  "title": "무스비",
-  "price": 129000,
-  "stock": 10,
-  "createdAt": "2025-01-15T10:30:00"
+  "title": "무스비 02",
+  "content": "세부 정보",
+  "color": "#111111",
+  "soldOut": true,
+  "stock": 45,
+  "images": [],
+  "dimensions": {
+    "lensWidth": 152.9,
+    "bridge": 0,
+    "frameFront": 162.9,
+    "templeLength": 109.3,
+    "lensHeight": 44.7,
+    "unit": "mm"
+  },
+  "createdAt": "2025-01-15T10:00:00",
 }
 ```
 

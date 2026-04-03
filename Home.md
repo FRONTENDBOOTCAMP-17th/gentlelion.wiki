@@ -92,22 +92,6 @@ feature/이슈번호-product-list
 
 ---
 
-## API
-
-### GET /products
-상품 목록 조회
-
-### POST /products
-상품 생성
-
-### PATCH /products/:id
-상품 수정
-
-### DELETE /products/:id
-상품 삭제
-
----
-
 ## 🛠️ 기술 스택
 
 ### UI / UX
